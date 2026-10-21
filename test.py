@@ -1,7 +1,7 @@
 import pandas as pd
 import numpy as np
 
-df = pd.read_csv("Data_MLB_2025_StatcastPostseason_PitchByPitch_20251102a (1).csv")
+df = pd.read_csv("Data_MLB_2025_StatcastPostseason_PitchByPitch_20251102a.csv")
 
 df["pitching_team"] = np.where(
     df["inning_topbot"] == "Top",
